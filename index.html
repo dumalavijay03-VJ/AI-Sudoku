@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudoku Web Game</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Sudoku</h1>
+    <div id="status" class="status-msg"></div>
+
+    <div id="board" class="board"></div>
+
+    <div class="controls">
+      <button id="btn-new">New Game</button>
+      <button id="btn-validate">Validate</button>
+      <button id="btn-solve">Solve</button>
+      <button id="btn-clear">Reset Inputs</button>
+    </div>
+  </div>
+
+  <script src="js/solver.js"></script>
+  <script src="js/app.js"></script>
+</body>
+<label for="difficulty-select">Difficulty:</label>
+<select id="difficulty-select">
+  <option value="easy">Easy</option>
+  <option value="medium" selected>Medium</option>
+  <option value="hard">Hard</option>
+</select>
+</html>
